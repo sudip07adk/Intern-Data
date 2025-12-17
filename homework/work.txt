@@ -1,0 +1,13 @@
+linux command wget - for file download. 
+curl command - 
+zip/unzip
+DNS records. 
+Domain (root domain, sub domain), .com.au vs .com.np, .edu.
+
+
+Advance. 
+linux command- tar, ln(soft link), top, ps, grep, "|", "&", "&&", "$"
+linux folder structure like /etc /bin /boot/ /mnt/ /proc/ /var/
+
+Register domain from https://register.com.np/domainavailable
+supriyatiwari.com.np -7 day
